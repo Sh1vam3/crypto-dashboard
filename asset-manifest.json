@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/crypto-dashboard/static/js/main.dfb1ead8.js",
+    "index.html": "/crypto-dashboard/index.html",
+    "main.dfb1ead8.js.map": "/crypto-dashboard/static/js/main.dfb1ead8.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.dfb1ead8.js"
+  ]
+}
